@@ -15,7 +15,6 @@ import adminRoutes from "./Admin/admin.route.js";
 import { createRequire } from 'module';
 
 const require = createRequire(import.meta.url);
-
 const router = express.Router();
 
 /**
